@@ -1,0 +1,1 @@
+si da excepcion de inicializar mirar el xml porque puede estar corrupto o algo
